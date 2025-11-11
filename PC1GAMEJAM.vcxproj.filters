@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Model">
+      <UniqueIdentifier>{199308d5-3f52-457e-9a59-395bc4eef04e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Service">
+      <UniqueIdentifier>{d6767570-ea3e-4dad-8228-97b1426ce01c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{dd39cba2-61ee-4306-918f-090590b0efaa}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="FrmGameJam.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Principal.cpp" />
+    <ClCompile Include="Figura.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Triangulo.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Cuadrado.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Pentagono.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Hexagono.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Heptagono.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Octagono.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Eneagono.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Decagono.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmTramo1.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Jugador.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Tramo1Service.cpp">
+      <Filter>Service</Filter>
+    </ClCompile>
+    <ClCompile Include="Power.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmTramo2.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Tramo2Service.cpp">
+      <Filter>Service</Filter>
+    </ClCompile>
+    <ClCompile Include="Tramo3Service.cpp">
+      <Filter>Service</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmTramo3.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="FrmGameJam.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Figura.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Triangulo.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Cuadrado.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Pentagono.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Hexagono.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Heptagono.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Octagono.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Eneagono.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Decagono.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmTramo1.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Jugador.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Tramo1Service.h">
+      <Filter>Service</Filter>
+    </ClInclude>
+    <ClInclude Include="Power.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmTramo2.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Tramo2Service.h">
+      <Filter>Service</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmTramo3.h" />
+    <ClInclude Include="Tramo3Service.h">
+      <Filter>Service</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
